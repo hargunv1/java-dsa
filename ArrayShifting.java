@@ -1,0 +1,48 @@
+public class ArrayShifting
+{
+    public static void main(String[] args)
+    {
+        
+        int[][] numArray = {
+            {1, 2, 3, 4, 5},
+            {11, 22, 33, 44, 55},
+            {111, 222, 333, 444, 555},
+            {1111, 2222, 3333, 4444, 5555}
+        };
+        printArray(numArray);
+        flipHorizontal(numArray);
+        printArray(numArray);
+    }
+
+    public static void flipHorizontal(int[][] numarray)
+    {
+        for (int row = 0; row < numarray.length; row++)
+        {
+            int first = 0;
+            int last = numarray[row].length - 1;
+            for (int col = numarray[row].length - 1; col >= 0; col--)
+            {
+                if (first == last)
+                {
+                    break;
+                }
+                int temp = numarray[row][first];
+                numarray[row][first] = numarray[row][last];
+                numarray[row][last] = temp;
+                first++;
+                last--;
+            }
+        }
+    }
+    public static void printArray(int[][] numbers)
+    {
+        for (int[] row : numbers)
+        {
+            for (int num : row)
+            {
+                System.out.print(num + "\t");
+            }
+            System.out.println();
+        }
+    }
+}
