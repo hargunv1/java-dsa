@@ -9,7 +9,9 @@ public class ArrayShifting
             {111, 222, 333, 444, 555},
             {1111, 2222, 3333, 4444, 5555}
         };
+        System.out.println("Here is the original array");
         printArray(numArray);
+        System.out.println("Here is the same array, flipped horizontally");
         flipHorizontal(numArray);
         printArray(numArray);
     }
@@ -33,6 +35,23 @@ public class ArrayShifting
                 last--;
             }
         }
+    }
+
+    public static void flipVertical(int[][] numarray)
+    {
+        int first = 0;
+        int last = numarray.length - 1;
+
+        for (first = 0; first < last; first++)
+            {
+                if (a>=z) {
+                    break;
+                }
+                int[] temp = numarray[first];
+                numarray[first] = numarray[last];
+                numarray[last] = temp;
+                last--;
+            }
     }
     public static void printArray(int[][] numbers)
     {
