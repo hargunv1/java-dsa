@@ -14,6 +14,9 @@ public class ArrayShifting
         System.out.println("Here is the same array, flipped horizontally");
         flipHorizontal(numArray);
         printArray(numArray);
+        System.out.println("Here is the same array, flipped vertically");
+        flipVertical(numArray);
+        printArray(numArray);
     }
 
     public static void flipHorizontal(int[][] numarray)
