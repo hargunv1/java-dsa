@@ -67,4 +67,18 @@ public class ArrayShifting
             System.out.println();
         }
     }
+    public static void shiftRight(int[][] numbers)
+    {
+        for (int row = 0; row < numbers.length; row++)
+            {
+                int lastIndex = numbers[row].length - 1;
+                int tempLastValue = numbers[row][lastIndex];
+
+                for (int col = lastIndex; col > 0; col--)
+                    {
+                        numbers[row][col] = numbers[row][col - 1];
+                    }
+                numbers[row][0] = tempLastValue;
+            }
+    }
 }
